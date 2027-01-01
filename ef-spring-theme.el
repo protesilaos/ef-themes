@@ -1,6 +1,6 @@
 ;;; ef-spring-theme.el --- Legible light theme with cool, varied colors (green, cyan, red) -*- lexical-binding:t -*-
 
-;; Copyright (C) 2022-2026  Free Software Foundation, Inc.
+;; Copyright (C) 2022-2027  Free Software Foundation, Inc.
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
